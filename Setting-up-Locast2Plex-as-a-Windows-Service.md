@@ -1,3 +1,5 @@
+*Thanks to tharris9d for contributing these instructions!*
+
 I wanted to share how to setup Locast2Plex as a windows service. 
 Why do it?
 1. It automatically loads on reboot.
