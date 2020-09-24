@@ -15,7 +15,7 @@ Some users reported issues when logging in with special characters in the passwo
 This error occurs when you finished watching or recording a channel.  It's related to Pythons http serving module, and is only shown for logging purposes.  Should be safe to ignore.
 
 ## Other potential issues
-- We've seen instances where locast2plex could conflict with actual HDHomerun devices, and disconnecting them temporarily fixed the issue.  Also, for 0.5.x users, you might be able to get them both working by adding the following lines to the end of config.ini, and changing it to match a device that doesn't exist on your network:
+- We've seen instances where locast2plex could conflict with physical tuner devices, and disconnecting them temporarily fixed the issue.  Also, for 0.5.x users, you might be able to get them both working by adding the following lines to the end of config.ini, and changing it to match a device that doesn't exist on your network:
 ```
 reporting_model=<new model name>
 reporting_firmware_name=<new firmware name>
