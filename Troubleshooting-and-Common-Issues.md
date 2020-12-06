@@ -14,6 +14,9 @@ Some users reported issues when logging in with special characters in the passwo
 ## [Errno 32] Broken pipe
 This error occurs when you finished watching or recording a channel.  It's related to Pythons http serving module, and is only shown for logging purposes.  Should be safe to ignore.
 
+## Kodi does not show proper channel numbers
+There are two aspects to this problem.  Kodi can show correct channel numbers (based on the channels.m3u), with a setting.  However, at the moment either Kodi or the IPTV Simple adapter (not sure which) has trouble with subchannels.  So, for channels with multiple subchannels, all subchannels will be marked as the main channel number.  To enable this, go into the PVR & Live TV settings (with Advanced Settings enabled), then check the "Use channel numbers from backend" option. 
+
 ## Other potential issues
 - We've seen instances where locast2plex could conflict with physical tuner devices, and disconnecting them temporarily fixed the issue.  Also, for 0.5.x users, you might be able to get them both working by adding the following lines to the end of config.ini, and changing it to match a device that doesn't exist on your network:
 ```
