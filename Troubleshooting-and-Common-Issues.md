@@ -17,6 +17,19 @@ This error occurs when you finished watching or recording a channel.  It's relat
 ## Kodi does not show proper channel numbers
 There are two aspects to this problem.  Kodi can show correct channel numbers (based on the channels.m3u), with a setting.  However, at the moment either Kodi or the IPTV Simple adapter (not sure which) has trouble with subchannels.  So, for channels with multiple subchannels, all subchannels will be marked as the main channel number.  To enable this, go into the PVR & Live TV settings (with Advanced Settings enabled), then check the "Use channel numbers from backend" option. 
 
+## locast2plex does not detect your location properly
+Sometimes we are not able to properly place your server in the right location.  You can override your location by adding the following settings to config.ini:
+```
+# Override by Zip Code
+override_zipcode = 18034
+
+# Override by Latitude and Longitude
+override_latitude = 33.3698
+override_longitude = -104.6709
+```
+
+With great power comes great responsibility.  Do not use these settings to receive stations you are not physically located in.
+
 ## Other potential issues
 - We've seen instances where locast2plex could conflict with physical tuner devices, and disconnecting them temporarily fixed the issue.  Also, for 0.5.x users, you might be able to get them both working by adding the following lines to the end of config.ini, and changing it to match a device that doesn't exist on your network:
 ```
